@@ -1,0 +1,8 @@
+*.env
+
+.idea/
+.mvn/
+.target/
+
+*.class
+*.jar
